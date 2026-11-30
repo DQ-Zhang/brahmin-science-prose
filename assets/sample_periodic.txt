@@ -1,0 +1,26 @@
+That the glycolytic rate of lymphocytes rises on stimulation has been known since
+the work of Hedeskov (1968). Where the rise begins, however, has not been settled:
+whether the enzymes themselves are activated, or whether they are supplied with
+more substrate, cannot be decided from measurements on whole cells alone. The
+experiments described below were designed to separate these two possibilities.
+
+Suspensions of node cells (2 x 10(7) per ml) were prepared in Krebs-Ringer
+phosphate containing 5 per cent homologous serum and were stirred at 37 C. Lactate
+was estimated on perchloric acid filtrates by the method of Barker and Summerson;
+lactate dehydrogenase was assayed in extracts prepared by the procedure of
+Kornberg, with pyruvate at 0.3 mM and DPNH at 0.1 mM. All reagents were purchased
+from Sigma Chemical Co.
+
+The rate of lactate formation rises within 30 min of adding phytohemagglutinin and
+reaches four times the resting value at 4 hr (Fig. 2); the activity of the enzyme
+in extracts, measured under optimal conditions, does not change appreciably in the
+same interval. The rise is therefore not due to an increase in the amount of
+active enzyme. It seems reasonable to infer that the intracellular concentration
+of pyruvate, and not the amount of enzyme, sets the rate; the possibility that the
+enzyme is present in an inactive precursor form is not excluded by these
+measurements, but no such precursor has been detected in extracts prepared at 0 C.
+
+These results do not exclude an effect of the lectin on the entry of glucose, and
+our estimate of intracellular pyruvate is indirect. Whether the same relation
+holds in the intact node we have not been able to decide; the amounts of material
+required are beyond the capacity of our present methods.

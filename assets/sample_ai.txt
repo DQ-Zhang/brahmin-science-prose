@@ -1,0 +1,14 @@
+In recent years, the intricate interplay between cellular metabolism and immune
+regulation has emerged as a crucial area of research. A growing body of evidence
+suggests that metabolic reprogramming plays a pivotal role in shaping T cell fate
+—yet the underlying mechanisms remain incompletely understood. In this study, we
+leveraged a comprehensive multi-omics approach to delve into the metabolic
+landscape of activated T cells. Importantly, our findings reveal that lactate
+dehydrogenase A (LDHA) acts as a key regulator of the glycolytic switch.
+Furthermore, LDHA inhibition robustly attenuated effector function. Notably, these
+effects were not only dose-dependent but also reversible. Taken together, our
+results shed light on the multifaceted role of LDHA and pave the way for novel
+therapeutic strategies. Overall, this study provides valuable insights into the
+metabolic control of immunity and lays a foundation for future investigations.
+It is important to note that these findings may potentially have broad
+implications for the development of next-generation immunotherapies.
