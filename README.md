@@ -168,6 +168,15 @@ The exit conditions, in this order: the reviewer accepts with no high-severity f
 
 This page is written in the register it describes, and under the same constraints: no em dashes, no marketing verbs, semicolons where two judgements belong in one breath, and an ending that states a limit rather than a hope. It is short on purpose. The skill is the argument; this page is only the door.
 
+## License
+
+Dual, by content type, because code and prose want different terms:
+
+- **Code** (`scripts/`, and the sample files in `assets/`): MIT. See `LICENSE`.
+- **Prose and documentation** (`README.md`, `SKILL.md`, `references/`): CC BY 4.0, so that the writing can be quoted, taught and built upon. See `LICENSE-prose`.
+
+The corpus is not distributed here. The quotations in `references/phrases.md` are single sentences, each carrying the document id it came from.
+
 ---
 
 *The three textures were formulated by Zhang Dingqi, who asked for classical Chinese literary thought to be brought to bear on modern English scientific writing. The apparatus around them was built with an agent in 2026, and then partly dismantled when the measurements proved less trustworthy than the reading.*
