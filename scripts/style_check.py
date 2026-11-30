@@ -304,7 +304,7 @@ def report_ai(path: str, as_json: bool = False, emit: bool = True) -> dict:
     Literal matches only: a hit is a question to ask about that sentence, never a
     verdict.  The reviewer in references/reviewer.md is the judge."""
     text = open(path, encoding="utf-8").read()
-    low = text.lower()
+    low = M.mask_code(text).lower()
     m = M.compute(text)
     off = M.find_offenders(text)
     rows = []

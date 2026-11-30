@@ -70,14 +70,15 @@ def compute(text: str) -> dict:
         r"(?:^|[.!?]\s)(?:however|thus|hence|therefore|accordingly|nevertheless)\b",
         flat))
 
-    ai_strict = _count(text, LX.AI_STRICT)
+    masked = mask_code(text)
+    ai_strict = _count(masked, LX.AI_STRICT)
     ai_soft = _count(text, LX.AI_SOFT)
-    ai_phrases = _count(text, LX.AI_PHRASES)
-    ai_subjects = sum(len(re.findall(p, low)) for p in LX.AI_SUBJECTS)
+    ai_phrases = _count(masked, LX.AI_PHRASES)
+    ai_subjects = sum(len(re.findall(p, mask_code(text).lower())) for p in LX.AI_SUBJECTS)
     closers_end = len(re.findall(CLOSER_RX, tail, re.I))
-    hedges = _count(text, LX.HEDGE_STACKS)
-    ai_patterns, _pattern_hits = count_patterns(text)
-    ai_openers = sum(1 for _ in re.finditer(LX.AI_OPENERS, text))
+    hedges = _count(masked, LX.HEDGE_STACKS)
+    ai_patterns, _pattern_hits = count_patterns(masked)
+    ai_openers = sum(1 for _ in re.finditer(LX.AI_OPENERS, masked))
 
     bullets = len(re.findall(LX.BULLET_BLOCK, text))
     bolds = len(re.findall(LX.BOLD, text))
@@ -129,6 +130,16 @@ def compute(text: str) -> dict:
     }
 
 
+def mask_code(text: str) -> str:
+    """Replace inline code and fenced blocks with spaces of equal length.
+
+    Offsets survive, so a quoted bad example ("`delve`") is not counted as a use
+    of the word, while reported spans still point into the original text."""
+    import re as _re
+    text = _re.sub(r"(?ms)^```.*?^```", lambda m: " " * len(m.group(0)), text)
+    return _re.sub(r"`[^`\n]*`", lambda m: " " * len(m.group(0)), text)
+
+
 def count_patterns(text: str) -> tuple[int, list[tuple[str, str]]]:
     """Count hard sentence-shape tells; return (hard_total, all hits).
 
@@ -148,7 +159,8 @@ def count_patterns(text: str) -> tuple[int, list[tuple[str, str]]]:
 
 def find_offenders(text: str) -> dict:
     """Concrete spans to show the author, not just counts."""
-    low = text.lower()
+    masked = mask_code(text)
+    low = masked.lower()
     out = {"ai_words": [], "ai_phrases": [], "ai_subjects": [], "closers": [],
            "emdash_context": [], "hedges": [], "ai_patterns": []}
     for w in LX.AI_STRICT + LX.AI_SOFT:
